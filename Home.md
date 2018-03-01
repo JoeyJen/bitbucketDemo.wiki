@@ -1,2 +1,2 @@
 Welcome to the bitbucketDemo wiki!
-Create Demo INfo
+Create Demo Info
